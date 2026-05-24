@@ -1,0 +1,208 @@
+
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday My Ciwi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background: linear-gradient(135deg,#ffb6d9,#ffd6e8,#ffeef5);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow-x:hidden;
+      padding:30px;
+    }
+
+    .container{
+      max-width:900px;
+      width:100%;
+      background:rgba(255,255,255,0.18);
+      backdrop-filter: blur(12px);
+      border:1px solid rgba(255,255,255,0.3);
+      border-radius:30px;
+      padding:40px;
+      text-align:center;
+      box-shadow:0 10px 40px rgba(0,0,0,0.15);
+      animation:fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    h1{
+      font-size:55px;
+      color:#ff2e7a;
+      margin-bottom:15px;
+      font-family:'Great Vibes',cursive;
+      text-shadow:0 4px 10px rgba(255,255,255,0.5);
+    }
+
+    .subtitle{
+      color:#8d3b5d;
+      font-size:18px;
+      margin-bottom:30px;
+    }
+
+    .cake-image{
+      width:100%;
+      max-width:500px;
+      border-radius:25px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      margin-bottom:35px;
+      animation:float 3s ease-in-out infinite;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-10px);
+      }
+      100%{
+        transform:translateY(0px);
+      }
+    }
+
+    .message{
+      font-size:18px;
+      line-height:1.9;
+      color:#5b2b3b;
+      background:rgba(255,255,255,0.45);
+      padding:30px;
+      border-radius:25px;
+      box-shadow: inset 0 0 10px rgba(255,255,255,0.5);
+    }
+
+    .message span{
+      display:block;
+      margin-top:25px;
+      font-size:28px;
+      color:#ff2e7a;
+      font-family:'Great Vibes',cursive;
+    }
+
+    .hearts{
+      position:fixed;
+      width:100%;
+      height:100%;
+      top:0;
+      left:0;
+      overflow:hidden;
+      z-index:-1;
+    }
+
+    .heart{
+      position:absolute;
+      bottom:-50px;
+      color:#ff5fa2;
+      animation:love 10s linear infinite;
+      font-size:24px;
+      opacity:0.7;
+    }
+
+    @keyframes love{
+      0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+      }
+      20%{
+        opacity:0.8;
+      }
+      100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+      }
+    }
+
+    .footer{
+      margin-top:35px;
+      color:#c93b7a;
+      font-weight:600;
+      font-size:20px;
+    }
+
+    @media(max-width:768px){
+      h1{
+        font-size:42px;
+      }
+
+      .message{
+        font-size:16px;
+        padding:22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hearts">
+    <div class="heart" style="left:10%; animation-delay:0s;">❤</div>
+    <div class="heart" style="left:20%; animation-delay:2s;">❤</div>
+    <div class="heart" style="left:35%; animation-delay:4s;">❤</div>
+    <div class="heart" style="left:50%; animation-delay:1s;">❤</div>
+    <div class="heart" style="left:65%; animation-delay:3s;">❤</div>
+    <div class="heart" style="left:80%; animation-delay:5s;">❤</div>
+    <div class="heart" style="left:90%; animation-delay:6s;">❤</div>
+  </div>
+
+  <div class="container">
+
+    <h1>Happy Birthday My Ciwi 💖</h1>
+
+    <p class="subtitle">
+      Hari spesial untukmu 🫶🏻✨
+    </p>
+
+    <!-- Ganti nama file sesuai gambar kamu -->
+    
+    <img src="https://i.ibb.co.com/20pvcXyR/Cake-png.png" alt="Cake-png" border="0"></a>
+
+    <div class="message">
+      Selamat ulang tahun untuk wanita hebat,
+      Semoga setiap langkahmu selalu dipenuhi kebahagiaan, kesehatan, dan cinta yang tidak pernah habis.  
+
+      <br><br>
+
+      Semoga semua impian dan harapanmu perlahan menjadi kenyataan.  
+      Jangan pernah berhenti tersenyum ya, karena senyummu selalu berhasil membuat dunia terasa lebih hangat.
+
+      <br><br>
+
+      Di hari spesial ini, aku cuma ingin kamu tahu…  
+      kamu sangat berarti, sangat disayang, dan selalu punya tempat spesial di hati siapapun. 💕
+
+      <span>
+        Dari bidi untuk Ciwi 🤍
+      </span>
+    </div>
+
+    <div class="footer">
+      ✨ Made with Love ✨
+    </div>
+
+  </div>
+
+</body>
+</html>
